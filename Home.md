@@ -1,4 +1,4 @@
-# Welcome to the PSemFlugSim wiki!
+# Welcome to the wiki!
 
 ### api usage examples
 
